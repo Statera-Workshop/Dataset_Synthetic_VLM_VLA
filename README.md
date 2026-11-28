@@ -26,6 +26,10 @@ SoC-Reach dataset statistics and md5: `results/socreach_stats.json` (2000 episod
 
 Nothing is downloaded; nothing is redistributed. Depth, LiDAR, voxel outputs and Levels 2-4 (meshes, physical interaction, long-horizon tasks) are planned for Phase 2.
 
+## Licence
+
+Apache-2.0 (`LICENSE`, `NOTICE`).
+
 ## Run
 
 ```bash
