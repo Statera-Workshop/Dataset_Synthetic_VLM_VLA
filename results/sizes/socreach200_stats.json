@@ -1,0 +1,22 @@
+{
+ "episodes": 200,
+ "frames": 2424,
+ "expert_success": 200,
+ "target_shape": {
+  "triangle": 40,
+  "square": 42,
+  "lshape": 48,
+  "tshape": 36,
+  "circle": 34
+ },
+ "target_color": {
+  "green": 30,
+  "red": 39,
+  "gray": 35,
+  "yellow": 27,
+  "purple": 27,
+  "blue": 42
+ },
+ "md5": "586a15650a8fc2954c6f7de9628a2ec1",
+ "seed0": 777000
+}

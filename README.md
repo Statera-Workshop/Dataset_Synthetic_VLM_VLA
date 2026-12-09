@@ -24,6 +24,19 @@ SOCREACH ORACLE GATE PASS {'true': {'n': 200, 'mean_steps': 11.44, 'success': 1.
 
 SoC-Reach dataset statistics and md5: `results/socreach_stats.json` (2000 episodes, 24947 frames, expert success 2000 / 2000).
 
+Generated SoC-Reach sets used in Wave 1 (seeds 777000 + episode index, so every smaller set is a prefix of the larger ones):
+
+| Set | Episodes | Frames | Expert success |
+| --- | --- | --- | --- |
+| `socreach50` | 50 | 624 | 50 / 50 |
+| `socreach100` | 100 | 1,260 | 100 / 100 |
+| `socreach200` | 200 | 2,424 | 200 / 200 |
+| `socreach500` | 500 | 6,294 | 500 / 500 |
+| `socreach` | 2,000 | 24,947 | 2000 / 2,000 |
+| `socreach10k` | 10,000 | 124,219 | 10000 / 10,000 |
+| `socreach50k` | 50,000 | 616,827 | 50000 / 50,000 |
+| `socreach200k` | 200,000 | 2,468,832 | 200000 / 200,000 |
+
 Nothing is downloaded; nothing is redistributed. Depth, LiDAR, voxel outputs and Levels 2-4 (meshes, physical interaction, long-horizon tasks) are planned for Phase 2.
 
 ## Licence
