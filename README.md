@@ -31,7 +31,9 @@ Generated SoC-Reach sets used in Wave 1 (seeds 777000 + episode index, so every 
 | `socreach50` | 50 | 624 | 50 / 50 |
 | `socreach100` | 100 | 1,260 | 100 / 100 |
 | `socreach200` | 200 | 2,424 | 200 / 200 |
+| `socreach300` | 300 | 3,706 | 300 / 300 |
 | `socreach500` | 500 | 6,294 | 500 / 500 |
+| `socreach1k` | 1,000 | 12,392 | 1000 / 1,000 |
 | `socreach` | 2,000 | 24,947 | 2000 / 2,000 |
 | `socreach10k` | 10,000 | 124,219 | 10000 / 10,000 |
 | `socreach50k` | 50,000 | 616,827 | 50000 / 50,000 |
